@@ -56,4 +56,5 @@ function buscarContato() {
   resultadoBusca.innerHTML = resultados.length
     ? resultados.map(r => ${r.nome}: ${r.numero}).join('<br>')
     : 'Contato não encontrado.';
-}
+} 
+oi-- 
